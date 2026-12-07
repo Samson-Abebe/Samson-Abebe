@@ -1,6 +1,6 @@
 <!-- Centered Animated Header -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Samson+Abebe;Software+Engineer+;AI+%26+Data+Science+Enthusiast;Problem+Solver+%7C+Lifelong+Learner" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Samson+Abebe;Data+Engineer+;AI+%26+Data+Science+Enthusiast;Problem+Solver+%7C+Lifelong+Learner" alt="Typing animation" />
 </h1>
 
 ---
@@ -24,9 +24,9 @@
 ## 🛠️ Tech Stack  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,react,flask,fastapi,html,css,js,nodejs,express" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,react,flask,html,css,js," /><br/>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode," />
 </p>
 
 ---
